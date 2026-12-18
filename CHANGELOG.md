@@ -1,3 +1,9 @@
+## v0.3.3 (2026-12-19)
+
+### Fix
+
+- avoid early pipe closure during installer checks
+
 ## v0.3.2 (2026-11-04)
 
 ## v0.3.1 (2026-08-29)

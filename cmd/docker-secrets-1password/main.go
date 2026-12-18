@@ -10,7 +10,7 @@ import (
 	"github.com/docker/secrets-engine/plugin"
 )
 
-var version = "v0.3.2"
+var version = "v0.3.3"
 
 type logger struct{}
 
