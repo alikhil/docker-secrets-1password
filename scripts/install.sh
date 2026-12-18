@@ -398,7 +398,7 @@ ensure_docker_access() {
 
   if ! docker_version_is_supported "${server_version}"; then
     warn "Docker Engine ${server_version} is older than the required ${MIN_DOCKER_VERSION}."
-    if dpkg-query -W -f='${Status}' docker-ce 2>/dev/null | grep -q 'ok installed'; then
+    if dpkg-query -W -f='${Status}' docker-ce 2>/dev/null | grep 'ok installed' >/dev/null; then
       warn "Upgrading Docker may restart the daemon and running containers."
       confirm "Upgrade Docker CE now?" no || die "Upgrade Docker Engine before continuing."
       install_docker_ce
@@ -698,7 +698,7 @@ verify_installation() {
     if docker pass plugins ls 2>/dev/null \
       | grep -F "${PROJECT_NAME}" \
       | grep -F "v${PLUGIN_VERSION}" \
-      | grep -Fq 'running'; then
+      | grep -F 'running' >/dev/null; then
       success "Provider is registered and running"
       registered="true"
       break
