@@ -4,11 +4,11 @@ go 1.26.11
 
 require (
 	github.com/1Password/connect-sdk-go v1.5.3
-	github.com/docker/secrets-engine/plugin v0.4.0
+	github.com/docker/secrets-engine/plugin v0.6.0
 )
 
 require (
-	github.com/docker/secrets-engine/client v1.0.0 // indirect
+	github.com/docker/secrets-engine/client v1.1.0 // indirect
 	github.com/docker/secrets-engine/secrets v1.0.0 // indirect
 	github.com/hashicorp/yamux v0.1.2 // indirect
 	github.com/opentracing/opentracing-go v1.2.0 // indirect
